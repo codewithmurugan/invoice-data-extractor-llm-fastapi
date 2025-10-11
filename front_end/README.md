@@ -36,3 +36,5 @@ npm run dev
 ```sh
 npm run build
 ```
+###output
+<img width="963" height="683" alt="PDF Invoice Processor - Google Chrome 10_11_2025 7_04_47 PM" src="https://github.com/user-attachments/assets/e2337b44-a7bb-412f-97ba-4f6f6a2f4fc4" />
