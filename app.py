@@ -1,5 +1,6 @@
 from invoice_extractor import extract_invoice_with_openai
 from fastapi import FastAPI, UploadFile, File
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 import pdfplumber
 import pandas as pd
@@ -7,6 +8,16 @@ import os
 
 
 app = FastAPI()
+
+# CORS configuration
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 UPLOAD_DIR = "uploads"
 OUTPUT_FILE = "output/invoice_data.xlsx"
 
