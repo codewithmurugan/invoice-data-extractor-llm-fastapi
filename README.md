@@ -3,6 +3,10 @@
 🎯 Goal
 
 Automatically extract structured data (like invoice number, date, amount, tax, vendor name, etc.) from PDF invoices using FastAPI, OpenAI (free LLM API key), and Python automation — then save results into an Excel/CSV file.
+**###front**
+<img width="963" height="683" alt="PDF Invoice Processor - Google Chrome 10_11_2025 7_04_47 PM" src="https://github.com/user-attachments/assets/8af84ac7-6941-4dd7-9664-b64c0b0af72a" />
+**###Excel ouput**
+<img width="1920" height="1020" alt="processed_invoice - Excel 10_11_2025 7_25_10 PM" src="https://github.com/user-attachments/assets/0eef17ff-fce8-49d7-80ed-ebe3f90aabbc" />
 
 🚀 Features
 
